@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Atalaia-Labs/.github/main/profile/upload-cc04d3b19749ba1e.png">
+  <img alt="Atalaia Labs: monitoramento de rede para provedores de internet" src="https://raw.githubusercontent.com/Atalaia-Labs/.github/main/profile/upload-3328d17c37739d12.png">
+</picture>
+
 Atalaia é a torre de vigia, e também quem fica de guarda lá em cima. A Atalaia Labs cria ferramentas para o provedor de internet ver a própria rede do mesmo jeito: tudo à vista, o tempo todo.
 
 ## Sentinela
